@@ -14,4 +14,8 @@ This is a list of interesting `npm` modules related to `teoria` in some way. If 
   - [pitch-fq](https://github.com/saebekassebil/pitch-fq) - Calculate the frequency of a note, in the pitch "coord" format. 
   - [teoria-simplify-note](https://github.com/saebekassebil/teoria-simplify-note) - Simplifies a note to another name with fewer accidentals Fx -> G, Cb -> B, etc.
   - [più](https://github.com/saebekassebil/piu) - A chord inferrer/recognizer that will turn a list of notes into a chord name.
-  - 
+  - [teoria-chord-progression](https://github.com/JasonStorey/teoria-chord-progression) - Creates diatonic chord progressions from scales.
+
+## Other interesting music theory related stuff
+
+  - [tonal](https://github.com/danigb/tonal) - A functional-programming cousin of teoria, with a very modular approach
